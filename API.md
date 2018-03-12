@@ -7,7 +7,7 @@ Get all cached assets. This list is updated daily.
 
 **Return data**
 
-### [Asset](API/#Asset)
+### [Asset](Data/#Asset)
 
 | Parameter | Type | Description  |
 | ------------- | ------------- | ------------- |
