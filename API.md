@@ -15,6 +15,8 @@ Get all cached assets. This list is updated daily.
 | name         | string  | Name of the asset                               |
 | isTypeCrypto | bool    | Indicates whether the currency is crypto or not |
 
+***
+
 ## Exchange rates
 Get exchange rate for assets.
 
