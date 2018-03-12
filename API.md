@@ -17,8 +17,9 @@ Get all cached assets. This list is updated daily.
 
 ## Exchange rates
 Get exchange rate for assets.
+
 **URL**: `/api/currency/exchangerates/[baseAsset]/[quoteAsset]`
-(example: /api/currency/exchangerates/BTC/USD)
+(example: `/api/currency/exchangerates/BTC/USD`)
 
 **Return data**
 
