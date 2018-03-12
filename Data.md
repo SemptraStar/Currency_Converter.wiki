@@ -13,7 +13,7 @@ This page contains the description of all data types used in API section.
 
 | Parameter  | Type     | Description                                           |
 | ---------- | -------- | ----------------------------------------------------- |
-| assetBase  | [Asset](Data/Asset) | The asset of which is transferred               |
-| assetQuote | [Asset](Data/Asset) | The asset in which to transfer                  |
+| assetBase  | [Asset](Data/#Asset) | The asset of which is transferred               |
+| assetQuote | [Asset](Data/#Asset) | The asset in which to transfer                  |
 | rate       | decimal        | Value of current conversion                     |
 | time       | DateTime       | Time when this rate has been received           |
