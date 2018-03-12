@@ -59,14 +59,12 @@ By default API returns first found assets, but you can specify the types by your
 
 ```json
 {
-    "assetBase":
-    {
+    "assetBase": {
             "assetId" : "BTC",
             "name" : "Bitcoin",
             "isTypeCrypto" : true
     },
-    "assetQuote":
-    {
+    "assetQuote": {
             "assetId" : "USD",
             "name" : "United States dollar",
             "isTypeCrypto" : false
