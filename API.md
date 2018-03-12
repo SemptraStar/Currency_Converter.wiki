@@ -15,6 +15,14 @@ Get all cached assets. This list is updated daily.
 | name         | string  | Name of the asset                               |
 | isTypeCrypto | bool    | Indicates whether the currency is crypto or not |
 
+```json
+[
+     { "assetId" : "BTC", "name" : "Bitcoin", "isTypeCrypto" : true },
+     { "assetId" : "BTCA", "name" : "Bitair", "isTypeCrypto" : true },
+     { "assetId" : "UAH", "name" : "Ukrainian Hryvnia", "isTypeCrypto" : false }
+]
+```
+
 ***
 
 ## Exchange rates
@@ -48,3 +56,22 @@ By default API returns first found assets, but you can specify the types by your
 | assetQuote | [Asset](Data/#Asset) | The asset in which to transfer                  |
 | rate       | decimal              | Value of current conversion                     |
 | time       | DateTime             | Time when this rate has been received           |
+
+```json
+{
+    "assetBase":
+    {
+            "assetId" : "BTC",
+            "name" : "Bitcoin",
+            "isTypeCrypto" : true
+    },
+    "assetQuote":
+    {
+            "assetId" : "USD",
+            "name" : "United States dollar",
+            "isTypeCrypto" : false
+    },
+    "rate" : 9867.19,
+    "time" : "2018-03-12T12:15:04.4639073+02:00"
+}
+```
