@@ -18,9 +18,23 @@ Get all cached assets. This list is updated daily.
 ## Exchange rates
 Get exchange rate for assets.
 
-**URL**: `/api/currency/exchangerates/[baseAsset]/[quoteAsset]`
+**URL**: `/api/currency/exchangerates/[baseAssetId]/[quoteAssetId]/{assetsType}`
 
-(example: `/api/currency/exchangerates/BTC/USD`)
+`assetsType` param is used to explicitly specify asset type.
+There are might be assets with the same Id, but different types.
+By default API returns first found assets, but you can specify the types by yourself.
+
+| assetsType                     | Description                |
+| ------------------------------ | -------------------------- |
+| `crypto-to-crypto`             | both assets are crypto     |
+| `crypto-to-quote`              | first asset is crypto      |
+| `base-to-crypto`               | second asset is crypto     |
+| `base-to-quote` (or any other) | both assets are not crypto | 
+
+**Examples**
+
+* `/api/currency/exchangerates/BTC/USD` - without `assetType`
+* `/api/currency/exchangerates/ETH/BTC/crypto-to-crypto` - with`assetType`
 
 **Return data**
 
