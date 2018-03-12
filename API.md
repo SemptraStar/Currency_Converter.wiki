@@ -24,8 +24,9 @@ Get exchange rate for assets.
 
 ### [ExchangeRate](Data/#ExchangeRate)
 
-| Parameter | Type | Description  |
-| ------------- | ------------- | ------------- |
-| assetId | string  | The internal asset id |
-| name | string  | Name of the asset |
-| isTypeCrypto | bool | Indicates whether the currency is crypto or not |
+| Parameter  | Type     | Description                                                 |
+| ---------- | -------- | ----------------------------------------------------------- |
+| assetBase  | [Asset](Data/#Asset) | The asset of which is transferred               |
+| assetQuote | [Asset](Data/#Asset) | The asset in which to transfer                  |
+| rate       | decimal              | Value of current conversion                     |
+| time       | DateTime             | Time when this rate has been received           |
