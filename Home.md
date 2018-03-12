@@ -1,1 +1,1 @@
-# Welcome to the Currency_Converter wiki!
+# Welcome to the Currency Converter wiki!
