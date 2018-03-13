@@ -9,11 +9,10 @@ Get all cached assets. This list is updated daily.
 
 ### [Asset](Data/#Asset)
 
-| Parameter    | Type    | Description                                     |
-| ------------ | ------- | -------------                                   |
-| assetId      | string  | The internal asset id                           |
-| name         | string  | Name of the asset                               |
-| isTypeCrypto | bool    | Indicates whether the currency is crypto or not |
+| Parameter | Type                 | Description                                   |
+| --------- | -------------------- | --------------------------------------------- |
+| message   | string               | Result message. Success if asset is returned. |
+| asset     | [Asset](Data/#Asset) | Asset object                                  |
 
 ```json
 [
@@ -50,26 +49,27 @@ By default API returns first found assets, but you can specify the types by your
 
 ### [ExchangeRate](Data/#ExchangeRate)
 
-| Parameter  | Type     | Description                                                 |
-| ---------- | -------- | ----------------------------------------------------------- |
-| assetBase  | [Asset](Data/#Asset) | The asset of which is transferred               |
-| assetQuote | [Asset](Data/#Asset) | The asset in which to transfer                  |
-| rate       | decimal              | Value of current conversion                     |
-| time       | DateTime             | Time when this rate has been received           |
+| Parameter  | Type                 | Description                                                  |
+| ---------- | -------------------- | ------------------------------------------------------------ |
+| message      | string                             | Result message. Success if rate is returned. |
+| exchangeRate | [ExchangeRate](Data/#ExchangeRate) | Exchange rate object.                        |
 
 ```json
 {
-    "assetBase": {
-            "assetId" : "BTC",
-            "name" : "Bitcoin",
-            "isTypeCrypto" : true
-    },
-    "assetQuote": {
-            "assetId" : "USD",
-            "name" : "United States dollar",
-            "isTypeCrypto" : false
-    },
-    "rate" : 9867.19,
-    "time" : "2018-03-12T12:15:04.4639073+02:00"
+    "message": "Success",
+    "exchangeRate": {
+        "assetBase": {
+            "assetId": "BTC",
+            "name": "Bitcoin",
+            "isTypeCrypto": true
+        },
+        "assetQuote": {
+            "assetId": "USD",
+            "name": "United States dollar",
+            "isTypeCrypto": false
+        },
+        "rate": 9203.15,
+        "time": "2018-03-13T10:02:53.196779+02:00"
+    }
 }
 ```
