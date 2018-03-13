@@ -1,9 +1,9 @@
-Root path: `https://easyconvert.azurewebsites.net/api/currency/`
+Root path: `easyconvert.azurewebsites.net/api/currency/`
 
 ## Assets
 Get all cached assets. This list is updated daily.
 
-**URL**: [`https://easyconvert.azurewebsites.net/api/currency/assets`](https://easyconvert.azurewebsites.net/api/currency/assets)
+**URL**: [`easyconvert.azurewebsites.net/api/currency/assets`](https://easyconvert.azurewebsites.net/api/currency/assets)
 
 **Return data**
 
@@ -27,7 +27,7 @@ Get all cached assets. This list is updated daily.
 ## Exchange rates
 Get exchange rate for assets.
 
-**URL**: [`https://easyconvert.azurewebsites.net/api/currency/assets`](https://easyconvert.azurewebsites.net/api/currency/assets)
+**URL**: [`easyconvert.azurewebsites.net/api/currency/assets`](https://easyconvert.azurewebsites.net/api/currency/assets)
 
 `assetsType` param is used to explicitly specify asset type.
 There are might be assets with the same Id, but different types.
@@ -42,8 +42,8 @@ By default API returns first found assets, but you can specify the types by your
 
 **Examples**
 
-* [`https://easyconvert.azurewebsites.net/api/currency/exchangerate/UAH/USD`](https://easyconvert.azurewebsites.net/api/currency/exchangerate/UAH/USD) - without `assetType`
-* [`https://easyconvert.azurewebsites.net/api/currency/exchangerate/ETH/BTC/crypto-to-crypto`](https://easyconvert.azurewebsites.net/api/currency/exchangerate/ETH/BTC/crypto-to-crypto) - with`assetType`
+* [`easyconvert.azurewebsites.net/api/currency/exchangerate/UAH/USD`](https://easyconvert.azurewebsites.net/api/currency/exchangerate/UAH/USD) - without `assetType`
+* [`easyconvert.azurewebsites.net/api/currency/exchangerate/ETH/BTC/crypto-to-crypto`](https://easyconvert.azurewebsites.net/api/currency/exchangerate/ETH/BTC/crypto-to-crypto) - with`assetType`
 
 **Return data**
 
